@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Geeta Hub 😈</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #111;
+            color: white;
+            padding-top: 100px;
+        }
+        button {
+            padding: 12px 25px;
+            margin: 10px;
+            font-size: 18px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .yes { background: green; color: white; }
+        .no { background: red; color: white; }
+    </style>
+</head>
+<body>
+
+    <h1>😈 Geeta Hub 😈</h1>
+    <h2>Kya Anirudh Topa hai?</h2>
+
+    <button class="yes" onclick="showResult()">Yes</button>
+    <button class="no" onclick="showResult()">No</button>
+
+    <script>
+        function showResult() {
+            document.body.innerHTML = `
+                <h1>😂 Result 😂</h1>
+                <h2>Haan sahi hai, Anirudh bahut bada topa hai 😎</h2>
+                <br>
+                <button onclick="location.reload()">Wapas jao</button>
+            `;
+        }
+    </script>
+
+</body>
+</html>
